@@ -26,7 +26,7 @@ const CONFIG = {
 /**
  * PROFILE PLACEHOLDER
  */
-const profilePlaceholder = "/harshit.jpg";
+const profilePlaceholder = "/harshit.png";
 
 /**
  * Helper to build vCard text (vCard 3.0)
